@@ -1,0 +1,241 @@
+chart_id,brand,category,gender,size_label,chest_cm,waist_cm,length_cm,unit,source
+SZ-0001,Roadster,tshirts,men,XS,33.9,28.3,26.0,in,brand_pdf
+SZ-0002,Roadster,tshirts,men,S,35.8,30.3,26.8,in,brand_pdf
+SZ-0003,Roadster,tshirts,men,M,38.2,32.7,27.6,in,brand_pdf
+SZ-0004,Roadster,tshirts,men,L,40.2,34.6,28.3,in,brand_pdf
+SZ-0005,Roadster,tshirts,men,XL,42.1,36.6,29.1,in,brand_pdf
+SZ-0006,Roadster,tshirts,men,XXL,44.1,38.6,29.9,in,brand_pdf
+SZ-0007,Roadster,shirts,men,XS,86,72,66,cm,brand_pdf
+SZ-0008,Roadster,shirts,men,S,91,77,68,cm,brand_pdf
+SZ-0009,Roadster,shirts,men,M,97,83,70,cm,brand_pdf
+SZ-0010,Roadster,shirts,men,L,102,88,72,cm,brand_pdf
+SZ-0011,Roadster,shirts,men,XL,107,93,74,cm,brand_pdf
+SZ-0012,Roadster,shirts,men,XXL,112,98,76,cm,brand_pdf
+SZ-0013,Roadster,tops,women,XS,86,72,66,cm,brand_pdf
+SZ-0014,Roadster,tops,women,S,91,77,68,cm,brand_pdf
+SZ-0015,Roadster,tops,women,M,97,83,70,cm,brand_pdf
+SZ-0016,Roadster,tops,women,L,102,88,72,cm,brand_pdf
+SZ-0017,Roadster,tops,women,XL,107,93,74,cm,brand_pdf
+SZ-0018,Roadster,tops,women,XXL,112,98,76,cm,brand_pdf
+SZ-0019,Roadster,jeans,men,XS,,72,66,cm,brand_pdf
+SZ-0020,Roadster,jeans,men,S,,77,68,cm,brand_pdf
+SZ-0021,Roadster,jeans,men,M,,83,70,cm,brand_pdf
+SZ-0022,Roadster,jeans,men,L,,88,72,cm,brand_pdf
+SZ-0023,Roadster,jeans,men,XL,,93,74,cm,brand_pdf
+SZ-0024,Roadster,jeans,men,XXL,,98,76,cm,brand_pdf
+SZ-0025,HRX,tshirts,men,XS,91,77,66,cm,brand_pdf
+SZ-0026,HRX,tshirts,men,S,96,82,68,cm,brand_pdf
+SZ-0027,HRX,tshirts,men,M,102,88,70,cm,brand_pdf
+SZ-0028,HRX,tshirts,men,L,107,93,72,cm,brand_pdf
+SZ-0029,HRX,tshirts,men,XL,112,98,74,cm,brand_pdf
+SZ-0030,HRX,tshirts,men,XXL,117,103,76,cm,brand_pdf
+SZ-0031,HRX,shirts,men,XS,91,77,66,cm,brand_pdf
+SZ-0032,HRX,shirts,men,S,96,82,68,cm,brand_pdf
+SZ-0033,HRX,shirts,men,M,102,88,70,cm,brand_pdf
+SZ-0034,HRX,shirts,men,L,107,93,72,cm,brand_pdf
+SZ-0035,HRX,shirts,men,XL,112,98,74,cm,brand_pdf
+SZ-0036,HRX,shirts,men,XXL,117,103,76,cm,brand_pdf
+SZ-0037,HRX,tops,women,XS,91,77,66,cm,brand_pdf
+SZ-0038,HRX,tops,women,S,96,82,68,cm,brand_pdf
+SZ-0039,HRX,tops,women,M,102,88,70,cm,brand_pdf
+SZ-0040,HRX,tops,women,L,107,93,72,cm,brand_pdf
+SZ-0041,HRX,tops,women,XL,112,98,74,cm,brand_pdf
+SZ-0042,HRX,tops,women,XXL,117,103,76,cm,brand_pdf
+SZ-0043,HRX,jeans,men,XS,,77,66,cm,brand_pdf
+SZ-0044,HRX,jeans,men,S,,82,68,cm,brand_pdf
+SZ-0045,HRX,jeans,men,M,,88,70,cm,brand_pdf
+SZ-0046,HRX,jeans,men,L,,93,72,cm,brand_pdf
+SZ-0047,HRX,jeans,men,XL,,98,74,cm,brand_pdf
+SZ-0048,HRX,jeans,men,XXL,,103,76,cm,brand_pdf
+SZ-0049,Mast & Harbour,tshirts,men,XS,86,72,66,cm,brand_pdf
+SZ-0050,Mast & Harbour,tshirts,men,S,91,77,68,cm,brand_pdf
+SZ-0051,Mast & Harbour,tshirts,men,M,97,83,70,cm,brand_pdf
+SZ-0052,Mast & Harbour,tshirts,men,L,102,88,72,cm,brand_pdf
+SZ-0053,Mast & Harbour,tshirts,men,XL,107,93,74,cm,brand_pdf
+SZ-0054,Mast & Harbour,tshirts,men,XXL,112,98,76,cm,brand_pdf
+SZ-0055,Mast & Harbour,shirts,men,XS,86,72,66,cm,brand_pdf
+SZ-0056,Mast & Harbour,shirts,men,S,91,77,68,cm,brand_pdf
+SZ-0057,Mast & Harbour,shirts,men,M,97,83,70,cm,brand_pdf
+SZ-0058,Mast & Harbour,shirts,men,L,102,88,72,cm,brand_pdf
+SZ-0059,Mast & Harbour,shirts,men,XL,107,93,74,cm,brand_pdf
+SZ-0060,Mast & Harbour,shirts,men,XXL,112,98,76,cm,brand_pdf
+SZ-0061,Mast & Harbour,tops,women,XS,86,72,66,cm,brand_pdf
+SZ-0062,Mast & Harbour,tops,women,S,91,77,68,cm,brand_pdf
+SZ-0063,Mast & Harbour,tops,women,M,97,83,70,cm,brand_pdf
+SZ-0064,Mast & Harbour,tops,women,L,102,88,72,cm,brand_pdf
+SZ-0065,Mast & Harbour,tops,women,XL,107,93,74,cm,brand_pdf
+SZ-0066,Mast & Harbour,tops,women,XXL,112,98,76,cm,brand_pdf
+SZ-0067,Mast & Harbour,jeans,men,XS,,72,66,cm,brand_pdf
+SZ-0068,Mast & Harbour,jeans,men,S,,77,68,cm,brand_pdf
+SZ-0069,Mast & Harbour,jeans,men,M,,83,70,cm,brand_pdf
+SZ-0070,Mast & Harbour,jeans,men,L,,88,72,cm,brand_pdf
+SZ-0071,Mast & Harbour,jeans,men,XL,,93,74,cm,brand_pdf
+SZ-0072,Mast & Harbour,jeans,men,XXL,,98,76,cm,brand_pdf
+SZ-0073,Here&Now,tshirts,men,XS,84,70,66,cm,brand_pdf
+SZ-0074,Here&Now,tshirts,men,S,89,75,68,cm,brand_pdf
+SZ-0075,Here&Now,tshirts,men,M,95,81,70,cm,brand_pdf
+SZ-0076,Here&Now,tshirts,men,L,100,86,72,cm,brand_pdf
+SZ-0077,Here&Now,tshirts,men,XL,105,91,74,cm,brand_pdf
+SZ-0078,Here&Now,tshirts,men,XXL,110,96,76,cm,brand_pdf
+SZ-0079,Here&Now,shirts,men,XS,84,70,66,cm,brand_pdf
+SZ-0080,Here&Now,shirts,men,S,89,75,68,cm,brand_pdf
+SZ-0081,Here&Now,shirts,men,M,95,81,70,cm,brand_pdf
+SZ-0082,Here&Now,shirts,men,L,100,86,72,cm,brand_pdf
+SZ-0083,Here&Now,shirts,men,XL,105,91,74,cm,brand_pdf
+SZ-0084,Here&Now,shirts,men,XXL,110,96,76,cm,brand_pdf
+SZ-0085,Here&Now,tops,women,XS,84,70,66,cm,brand_pdf
+SZ-0086,Here&Now,tops,women,S,89,75,68,cm,brand_pdf
+SZ-0087,Here&Now,tops,women,M,95,81,70,cm,brand_pdf
+SZ-0088,Here&Now,tops,women,L,100,86,72,cm,brand_pdf
+SZ-0089,Here&Now,tops,women,XL,105,91,74,cm,brand_pdf
+SZ-0090,Here&Now,tops,women,XXL,110,96,76,cm,brand_pdf
+SZ-0091,Here&Now,jeans,men,XS,,70,66,cm,brand_pdf
+SZ-0092,Here&Now,jeans,men,S,,75,68,cm,brand_pdf
+SZ-0093,Here&Now,jeans,men,M,,,70,cm,brand_pdf
+SZ-0094,Here&Now,jeans,men,L,,,72,cm,brand_pdf
+SZ-0095,Here&Now,jeans,men,XL,,91,74,cm,brand_pdf
+SZ-0096,Here&Now,jeans,men,XXL,,96,76,cm,brand_pdf
+SZ-0097,Dressberry,tshirts,men,XS,82,68,66,cm,brand_pdf
+SZ-0098,Dressberry,tshirts,men,S,87,73,68,cm,brand_pdf
+SZ-0099,Dressberry,tshirts,men,M,93,79,70,cm,brand_pdf
+SZ-0100,Dressberry,tshirts,men,L,98,84,72,cm,brand_pdf
+SZ-0101,Dressberry,tshirts,men,XL,103,89,74,cm,brand_pdf
+SZ-0102,Dressberry,tshirts,men,XXL,108,94,76,cm,brand_pdf
+SZ-0103,Dressberry,shirts,men,XS,82,68,66,cm,brand_pdf
+SZ-0104,Dressberry,shirts,men,S,87,73,68,cm,brand_pdf
+SZ-0105,Dressberry,shirts,men,M,93,79,70,cm,brand_pdf
+SZ-0106,Dressberry,shirts,men,L,98,84,72,cm,brand_pdf
+SZ-0107,Dressberry,shirts,men,XL,103,89,74,cm,brand_pdf
+SZ-0108,Dressberry,shirts,men,XXL,108,94,76,cm,brand_pdf
+SZ-0109,Dressberry,tops,women,XS,82,68,66,cm,brand_pdf
+SZ-0110,Dressberry,tops,women,S,87,73,68,cm,brand_pdf
+SZ-0111,Dressberry,tops,women,M,93,79,70,cm,brand_pdf
+SZ-0112,Dressberry,tops,women,L,98,84,72,cm,brand_pdf
+SZ-0113,Dressberry,tops,women,XL,103,89,74,cm,brand_pdf
+SZ-0114,Dressberry,tops,women,XXL,108,94,76,cm,brand_pdf
+SZ-0115,Dressberry,jeans,men,XS,,68,66,cm,brand_pdf
+SZ-0116,Dressberry,jeans,men,S,,73,68,cm,brand_pdf
+SZ-0117,Dressberry,jeans,men,M,,79,70,cm,brand_pdf
+SZ-0118,Dressberry,jeans,men,L,,84,72,cm,brand_pdf
+SZ-0119,Dressberry,jeans,men,XL,,89,74,cm,brand_pdf
+SZ-0120,Dressberry,jeans,men,XXL,,94,76,cm,brand_pdf
+SZ-0121,Mast & Harbour,shirts,men,M,104,90,70,cm,seller_upload
+SZ-0122,HRX,tshirts,men,S,58,52,44,cm,kids_chart
+SZ-0123,HRX,tshirts,men,M,62,56,47,cm,kids_chart
+SZ-0124,HRX,tshirts,men,L,66,60,50,cm,kids_chart
+SZ-0125,HRX,tshirts,men,XL,70,64,53,cm,kids_chart
+SZ-0126,HRX,tshirts,men,XXL,74,68,56,cm,kids_chart
+SZ-0127,HRX,tshirts,men,XS,78,72,59,cm,kids_chart
+SZ-0128,Dressberry,tops,women,Free Size,,,,cm,brand_pdf
+SZ-0129,Dressberry,tops,women,Free Size,,,,cm,brand_pdf
+SZ-0130,Dressberry,tops,women,Free Size,,,,cm,brand_pdf
+SZ-0131,HRX,dresses,women,XXL,114,100,100,cm,brand_pdf
+SZ-0132,Mast & Harbour,dresses,women,XS,83,69,90,cm,brand_pdf
+SZ-0133,Here&Now,dresses,women,S,86,72,92,cm,brand_pdf
+SZ-0134,Dressberry,dresses,women,M,90,76,94,cm,brand_pdf
+SZ-0135,Roadster,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0136,HRX,dresses,women,XL,109,95,98,cm,brand_pdf
+SZ-0137,Mast & Harbour,dresses,women,XXL,109,95,100,cm,brand_pdf
+SZ-0138,Here&Now,dresses,women,XS,81,67,90,cm,brand_pdf
+SZ-0139,Dressberry,dresses,women,S,84,70,92,cm,brand_pdf
+SZ-0140,Roadster,dresses,women,M,94,80,94,cm,brand_pdf
+SZ-0141,HRX,dresses,women,L,104,90,96,cm,brand_pdf
+SZ-0142,Mast & Harbour,dresses,women,XL,104,90,98,cm,brand_pdf
+SZ-0143,Here&Now,dresses,women,XXL,107,93,100,cm,brand_pdf
+SZ-0144,Dressberry,dresses,women,XS,79,65,90,cm,brand_pdf
+SZ-0145,Roadster,dresses,women,S,88,74,92,cm,brand_pdf
+SZ-0146,HRX,dresses,women,M,99,85,94,cm,brand_pdf
+SZ-0147,Mast & Harbour,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0148,Here&Now,dresses,women,XL,102,88,98,cm,brand_pdf
+SZ-0149,Dressberry,dresses,women,XXL,105,91,100,cm,brand_pdf
+SZ-0150,Roadster,dresses,women,XS,83,69,90,cm,brand_pdf
+SZ-0151,HRX,dresses,women,S,93,79,92,cm,brand_pdf
+SZ-0152,Mast & Harbour,dresses,women,M,94,80,94,cm,brand_pdf
+SZ-0153,Here&Now,dresses,women,L,97,83,96,cm,brand_pdf
+SZ-0154,Dressberry,dresses,women,XL,100,86,98,cm,brand_pdf
+SZ-0155,Roadster,dresses,women,XXL,109,95,100,cm,brand_pdf
+SZ-0156,HRX,dresses,women,XS,88,74,90,cm,brand_pdf
+SZ-0157,Mast & Harbour,dresses,women,S,88,74,92,cm,brand_pdf
+SZ-0158,Here&Now,dresses,women,M,92,78,94,cm,brand_pdf
+SZ-0159,Dressberry,dresses,women,L,95,81,96,cm,brand_pdf
+SZ-0160,Roadster,dresses,women,XL,104,90,98,cm,brand_pdf
+SZ-0161,HRX,dresses,women,XXL,114,100,100,cm,brand_pdf
+SZ-0162,Mast & Harbour,dresses,women,XS,83,69,90,cm,brand_pdf
+SZ-0163,Here&Now,dresses,women,S,86,72,92,cm,brand_pdf
+SZ-0164,Dressberry,dresses,women,M,90,76,94,cm,brand_pdf
+SZ-0165,Roadster,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0166,HRX,dresses,women,XL,109,95,98,cm,brand_pdf
+SZ-0167,Mast & Harbour,dresses,women,XXL,109,95,100,cm,brand_pdf
+SZ-0168,Here&Now,dresses,women,XS,81,67,90,cm,brand_pdf
+SZ-0169,Dressberry,dresses,women,S,84,70,92,cm,brand_pdf
+SZ-0170,Roadster,dresses,women,M,94,80,94,cm,brand_pdf
+SZ-0171,HRX,dresses,women,L,104,90,96,cm,brand_pdf
+SZ-0172,Mast & Harbour,dresses,women,XL,104,90,98,cm,brand_pdf
+SZ-0173,Here&Now,dresses,women,XXL,107,93,100,cm,brand_pdf
+SZ-0174,Dressberry,dresses,women,XS,79,65,90,cm,brand_pdf
+SZ-0175,Roadster,dresses,women,S,88,74,92,cm,brand_pdf
+SZ-0176,HRX,dresses,women,M,99,85,94,cm,brand_pdf
+SZ-0177,Mast & Harbour,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0178,Here&Now,dresses,women,XL,102,88,98,cm,brand_pdf
+SZ-0179,Dressberry,dresses,women,XXL,105,91,100,cm,brand_pdf
+SZ-0180,Roadster,dresses,women,XS,83,69,90,cm,brand_pdf
+SZ-0181,HRX,dresses,women,S,93,79,92,cm,brand_pdf
+SZ-0182,Mast & Harbour,dresses,women,M,94,80,94,cm,brand_pdf
+SZ-0183,Here&Now,dresses,women,L,97,83,96,cm,brand_pdf
+SZ-0184,Dressberry,dresses,women,XL,100,86,98,cm,brand_pdf
+SZ-0185,Roadster,dresses,women,XXL,109,95,100,cm,brand_pdf
+SZ-0186,HRX,dresses,women,XS,88,74,90,cm,brand_pdf
+SZ-0187,Mast & Harbour,dresses,women,S,88,74,92,cm,brand_pdf
+SZ-0188,Here&Now,dresses,women,M,92,78,94,cm,brand_pdf
+SZ-0189,Dressberry,dresses,women,L,95,81,96,cm,brand_pdf
+SZ-0190,Roadster,dresses,women,XL,104,90,98,cm,brand_pdf
+SZ-0191,HRX,dresses,women,XXL,114,100,100,cm,brand_pdf
+SZ-0192,Mast & Harbour,dresses,women,XS,83,69,90,cm,brand_pdf
+SZ-0193,Here&Now,dresses,women,S,86,72,92,cm,brand_pdf
+SZ-0194,Dressberry,dresses,women,M,90,76,94,cm,brand_pdf
+SZ-0195,Roadster,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0196,HRX,dresses,women,XL,109,95,98,cm,brand_pdf
+SZ-0197,Mast & Harbour,dresses,women,XXL,109,95,100,cm,brand_pdf
+SZ-0198,Here&Now,dresses,women,XS,81,67,90,cm,brand_pdf
+SZ-0199,Dressberry,dresses,women,S,84,70,92,cm,brand_pdf
+SZ-0200,Roadster,dresses,women,M,94,80,94,cm,brand_pdf
+SZ-0201,HRX,dresses,women,L,104,90,96,cm,brand_pdf
+SZ-0202,Mast & Harbour,dresses,women,XL,104,90,98,cm,brand_pdf
+SZ-0203,Here&Now,dresses,women,XXL,107,93,100,cm,brand_pdf
+SZ-0204,Dressberry,dresses,women,XS,79,65,90,cm,brand_pdf
+SZ-0205,Roadster,dresses,women,S,88,74,92,cm,brand_pdf
+SZ-0206,HRX,dresses,women,M,99,85,94,cm,brand_pdf
+SZ-0207,Mast & Harbour,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0208,Here&Now,dresses,women,XL,102,88,98,cm,brand_pdf
+SZ-0209,Dressberry,dresses,women,XXL,105,91,100,cm,brand_pdf
+SZ-0210,Roadster,dresses,women,XS,83,69,90,cm,brand_pdf
+SZ-0211,HRX,dresses,women,S,93,79,92,cm,brand_pdf
+SZ-0212,Mast & Harbour,dresses,women,M,94,80,94,cm,brand_pdf
+SZ-0213,Here&Now,dresses,women,L,97,83,96,cm,brand_pdf
+SZ-0214,Dressberry,dresses,women,XL,100,86,98,cm,brand_pdf
+SZ-0215,Roadster,dresses,women,XXL,109,95,100,cm,brand_pdf
+SZ-0216,HRX,dresses,women,XS,88,74,90,cm,brand_pdf
+SZ-0217,Mast & Harbour,dresses,women,S,88,74,92,cm,brand_pdf
+SZ-0218,Here&Now,dresses,women,M,92,78,94,cm,brand_pdf
+SZ-0219,Dressberry,dresses,women,L,95,81,96,cm,brand_pdf
+SZ-0220,Roadster,dresses,women,XL,104,90,98,cm,brand_pdf
+SZ-0221,HRX,dresses,women,XXL,114,100,100,cm,brand_pdf
+SZ-0222,Mast & Harbour,dresses,women,XS,83,69,90,cm,brand_pdf
+SZ-0223,Here&Now,dresses,women,S,86,72,92,cm,brand_pdf
+SZ-0224,Dressberry,dresses,women,M,90,76,94,cm,brand_pdf
+SZ-0225,Roadster,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0226,HRX,dresses,women,XL,109,95,98,cm,brand_pdf
+SZ-0227,Mast & Harbour,dresses,women,XXL,109,95,100,cm,brand_pdf
+SZ-0228,Here&Now,dresses,women,XS,81,67,90,cm,brand_pdf
+SZ-0229,Dressberry,dresses,women,S,84,70,92,cm,brand_pdf
+SZ-0230,Roadster,dresses,women,M,94,80,94,cm,brand_pdf
+SZ-0231,HRX,dresses,women,L,104,90,96,cm,brand_pdf
+SZ-0232,Mast & Harbour,dresses,women,XL,104,90,98,cm,brand_pdf
+SZ-0233,Here&Now,dresses,women,XXL,107,93,100,cm,brand_pdf
+SZ-0234,Dressberry,dresses,women,XS,79,65,90,cm,brand_pdf
+SZ-0235,Roadster,dresses,women,S,88,74,92,cm,brand_pdf
+SZ-0236,HRX,dresses,women,M,99,85,94,cm,brand_pdf
+SZ-0237,Mast & Harbour,dresses,women,L,99,85,96,cm,brand_pdf
+SZ-0238,Here&Now,dresses,women,XL,102,88,98,cm,brand_pdf
+SZ-0239,Dressberry,dresses,women,XXL,105,91,100,cm,brand_pdf
+SZ-0240,Roadster,dresses,women,XS,83,69,90,cm,brand_pdf

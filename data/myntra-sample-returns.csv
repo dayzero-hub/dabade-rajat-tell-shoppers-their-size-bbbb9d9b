@@ -1,0 +1,61 @@
+order_id,brand,category,size_bought,return_reason,customer_note
+MYN-R001,Roadster,tshirts,M,size_too_small,fits like kids size
+MYN-R002,Roadster,tshirts,M,size_too_small,too tight on chest
+MYN-R003,Roadster,tshirts,M,size_too_small,too tight on chest
+MYN-R004,Roadster,tshirts,M,size_too_small,fits like kids size
+MYN-R005,Roadster,tshirts,M,size_too_small,chest bahut tight hai
+MYN-R006,Roadster,tshirts,M,size_too_small,chest bahut tight hai
+MYN-R007,Roadster,tshirts,M,size_too_small,fits like kids size
+MYN-R008,Roadster,tshirts,M,size_too_small,"size chota nikla, M liya tha"
+MYN-R009,Roadster,tshirts,M,size_too_small,"size chota nikla, M liya tha"
+MYN-R010,Roadster,tshirts,M,size_too_small,fits like kids size
+MYN-R011,Roadster,tshirts,M,size_too_small,chest bahut tight hai
+MYN-R012,Roadster,tshirts,M,size_too_small,too tight on chest
+MYN-R013,Roadster,tshirts,M,size_too_small,"size chota nikla, M liya tha"
+MYN-R014,Roadster,tshirts,M,size_too_small,chest bahut tight hai
+MYN-R015,HRX,tshirts,L,size_too_small,this is a kids tee??
+MYN-R016,HRX,tshirts,L,size_too_small,this is a kids tee??
+MYN-R017,HRX,tshirts,L,size_too_small,this is a kids tee??
+MYN-R018,HRX,tshirts,L,size_too_small,this is a kids tee??
+MYN-R019,HRX,tshirts,S,size_too_large,"bahut loose, S bhi bada hai"
+MYN-R020,HRX,tshirts,S,size_too_large,"bahut loose, S bhi bada hai"
+MYN-R021,HRX,tshirts,S,size_too_large,"bahut loose, S bhi bada hai"
+MYN-R022,HRX,tshirts,S,size_too_large,"bahut loose, S bhi bada hai"
+MYN-R023,Mast & Harbour,shirts,M,size_inconsistent,second M I ordered fits differently
+MYN-R024,Mast & Harbour,shirts,M,size_inconsistent,second M I ordered fits differently
+MYN-R025,Mast & Harbour,shirts,M,size_inconsistent,second M I ordered fits differently
+MYN-R026,Roadster,tops,XS,late_delivery,
+MYN-R027,Here&Now,tops,XL,late_delivery,
+MYN-R028,Mast & Harbour,tops,S,colour_different,
+MYN-R029,Dressberry,dresses,XXL,damaged,
+MYN-R030,Dressberry,jeans,XXL,changed_mind,
+MYN-R031,Dressberry,dresses,XL,changed_mind,
+MYN-R032,Mast & Harbour,tops,L,damaged,
+MYN-R033,Here&Now,shirts,XXL,damaged,
+MYN-R034,HRX,jeans,XL,changed_mind,
+MYN-R035,Dressberry,jeans,XL,colour_different,
+MYN-R036,Roadster,tops,L,colour_different,
+MYN-R037,Dressberry,dresses,XL,changed_mind,
+MYN-R038,Dressberry,dresses,XS,changed_mind,
+MYN-R039,Mast & Harbour,dresses,L,damaged,
+MYN-R040,Mast & Harbour,jeans,XS,colour_different,
+MYN-R041,Here&Now,jeans,M,damaged,
+MYN-R042,Dressberry,tops,L,damaged,
+MYN-R043,Here&Now,tops,XS,late_delivery,
+MYN-R044,Here&Now,tops,S,damaged,
+MYN-R045,Roadster,jeans,XXL,colour_different,
+MYN-R046,Dressberry,shirts,XXL,colour_different,
+MYN-R047,Mast & Harbour,tops,L,late_delivery,
+MYN-R048,HRX,tops,XS,changed_mind,
+MYN-R049,Here&Now,jeans,L,changed_mind,
+MYN-R050,HRX,tops,XS,damaged,
+MYN-R051,Dressberry,jeans,M,colour_different,
+MYN-R052,Here&Now,jeans,XS,late_delivery,
+MYN-R053,Mast & Harbour,shirts,S,late_delivery,
+MYN-R054,Roadster,jeans,XL,changed_mind,
+MYN-R055,Here&Now,shirts,M,colour_different,
+MYN-R056,Mast & Harbour,tops,XS,damaged,
+MYN-R057,Mast & Harbour,shirts,S,damaged,
+MYN-R058,Roadster,dresses,XL,colour_different,
+MYN-R059,HRX,shirts,L,changed_mind,
+MYN-R060,Roadster,dresses,L,colour_different,
